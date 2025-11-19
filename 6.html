@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satwika Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: #f4f4f4;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #222;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .skills {
+            padding: 50px 20px;
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-box {
+            padding: 20px;
+            background: #e8e8e8;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 1023px) {
+            .skill-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 767px) {
+            nav {
+                display: block;
+                text-align: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .skill-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Satwika</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Hello, I'm Satwika</h1>
+        <p>A CSE student passionate about software development, AI tools, and building creative digital solutions.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
+        <div class="skill-grid">
+            <div class="skill-box">Python</div>
+            <div class="skill-box">HTML & CSS</div>
+            <div class="skill-box">Java</div>
+            <div class="skill-box">C Programming</div>
+            <div class="skill-box">SQL</div>
+            <div class="skill-box">Machine Learning Basics</div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Connect with me:</p>
+        <p>🌐 GitHub | 🔗 LinkedIn | 📧 satwika@example.com</p>
+    </footer>
+</body>
+</html>
